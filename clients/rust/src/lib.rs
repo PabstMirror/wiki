@@ -209,7 +209,6 @@ impl Wiki {
             Self::update_git(&repo).is_ok()
         };
         let validated = validate_repo_structure(&appdata);
-        let validated = false;
         if !validated {
             return Err(format!("Invalid repository structure [Updated: {updated}]"));
         }
